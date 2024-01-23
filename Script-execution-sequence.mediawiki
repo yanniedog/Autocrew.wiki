@@ -1,5 +1,7 @@
 Without ngrok configuration
-![image](https://github.com/yanniedog/autocrew/assets/25560742/b56b1755-f0b9-49a5-bbc9-81cd6ab02337)
+![image](https://github.com/yanniedog/autocrew/assets/25560742/201544d9-299c-4271-87cf-0cfd6f572961)
+
 
 With ngrok configuration
-![image](https://github.com/yanniedog/autocrew/assets/25560742/a5e6444c-fb58-4a02-8a8b-dd07490bd1af)
+![image](https://github.com/yanniedog/autocrew/assets/25560742/9e79024e-97ed-453c-9432-b5b5a3544455)
+
