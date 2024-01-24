@@ -1,3 +1,4 @@
-[updated_cleaned_summary_of_qualities.xlsx](https://github.com/yanniedog/autocrew/files/14019848/updated_cleaned_summary_of_qualities.xlsx)
+
+[script_functions_20240124.xlsx](https://github.com/yanniedog/autocrew/files/14032307/script_functions_20240124.xlsx)
 
 Summary of all files in the repo
